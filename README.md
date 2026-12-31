@@ -9,6 +9,7 @@ An agent skill that makes an AI assistant explain what a BioLab.run MCP connecti
 - `tests/`: five test cases with made-up tool results and pass checklists
 - `results/`: every reply, unedited
 - `BEFORE-AFTER.md`: scores, what changed and known limits
+- `PLAN.md`: the plan of action and a summary of what was made
 
 ## Run the tests
 
@@ -25,3 +26,5 @@ Repeat three times per case, in a new chat each time:
 The saved results came from separate `claude -p` sessions with tools turned off.
 
 All names, IDs and tool results are invented. The facts come from the [public MCP page](https://docs.biolab.run/development/mcp/), checked on 2026-12-31.
+
+The skill was drafted and tested with help from Claude Code.
