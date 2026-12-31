@@ -34,6 +34,7 @@ The checklist does not test for this mistake, so v2 run 2 counts as a pass above
 ## Still not perfect
 
 - Three runs per case is a small sample, on one model. 15/15 does not prove it works every time.
+- The final version still slips sometimes. In two extra case 3 runs after the scored tests, one reply added a second next step: "To download your files or start a run, use BioLab.run directly." By the scoring above, that run would fail. It is not in the table or in `results/`.
 - All tool results are made up. The skill has not been run on a live BioLab.run connection, and the field names are an assumption taken from the public SDK.
 - It focuses on API keys. The public MCP page also describes signing in with a BioLab account. The skill has a rule for a result with no key, but no test covers it.
 - In case 1, some replies also listed `list_workspaces`, which was not needed. It is read-only and not on the checklist.
